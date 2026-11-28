@@ -239,10 +239,13 @@ The idea was to combine technical storytelling with an interactive experience, c
 
 ## 🐍 Contribution Snake
 
-<img src="https://raw.githubusercontent.com/kashish836/kashish836/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kashish836/kashish836/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
 
 <br/>
-
 ## 💡 Currently Learning
 
 ```text
