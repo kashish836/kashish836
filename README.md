@@ -106,6 +106,32 @@ The project explores how computer vision and lightweight ML models can make assi
 🔗 **Repository:** https://github.com/kashish836/isl-translator
 
 ---
+### 🛡️ Relay — WhatsApp Message Notification Router
+
+An intelligent multimodal notification-routing system built during the **HackerRank Orchestrate — August 2026 hackathon**, where the project achieved a **Top 20% finish (#386 out of 1,983 participants)**.
+
+Relay processes incoming WhatsApp messages across text, images/posters and voice notes, then classifies them into:
+
+`Notify` · `Digest` · `Mute`
+
+The system combines LLM-based personalization with a separate **deterministic safety layer**.
+
+* Multimodal message processing across text, images and audio
+* LLM-powered notification classification
+* Vision-based image understanding and OCR
+* Voice transcription using Whisper
+* Rule-based risk detection for OTPs, credentials and payment requests
+* Deterministic safety checks and risk scoring
+
+> **Personalization comes from the model. Safety comes from code.**
+
+**Stack**
+
+`Python` · `Groq` · `Llama` · `Llama 4 Scout` · `Whisper` · `OCR` · `Rule-based Risk Engine`
+
+🔗 **Repository:** https://github.com/kashish836/whatsapp-notification-router
+
+---
 
 ### 👕 Fashion Recommender
 
